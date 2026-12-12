@@ -6,7 +6,7 @@ afternoon. None needs reading the code.
 ## 1. One command (about 5 minutes)
 
 ```bash
-docker run --rm ghcr.io/ptk030/lifeline-test verify --network mainnet
+docker run --rm ghcr.io/ptakkakh/lifeline-test verify --network mainnet
 ```
 
 or, with Node.js 22+ and a clone of this repository:

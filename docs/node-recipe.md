@@ -22,7 +22,7 @@ Add an A record (and AAAA, if the server has IPv6) for the node's name, e.g.
 ## 2. Prepare the server
 
 ```bash
-git clone https://github.com/PTK030/ckb-lifeline
+git clone https://github.com/ptakkakh/ckb-lifeline
 cd ckb-lifeline
 sudo sh node/scripts/setup-vps.sh
 ```

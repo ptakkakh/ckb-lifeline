@@ -82,7 +82,7 @@ ckb-lifeline 补上另一半：由更多人运行、浏览器能够连接的更�
 ### 运行节点
 
 ```bash
-git clone https://github.com/PTK030/ckb-lifeline
+git clone https://github.com/ptakkakh/ckb-lifeline
 cd ckb-lifeline
 sudo sh node/scripts/setup-vps.sh
 cp node/.env.example node/.env     # 你的域名，mainnet 或 testnet
@@ -113,7 +113,7 @@ npx lifeline verify --network mainnet        # B 和 C 各一次试验，约 5 �
 npx lifeline test --network mainnet --conditions A,B --trials 10 --location <你所在的位置>
 ```
 
-或者不安装 Node.js：`docker run --rm ghcr.io/ptk030/lifeline-test verify --network mainnet`。
+或者不安装 Node.js：`docker run --rm ghcr.io/ptakkakh/lifeline-test verify --network mainnet`。
 
 ## 独立节点
 

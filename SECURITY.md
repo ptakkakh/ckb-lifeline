@@ -6,7 +6,7 @@ that builds the list in. Please report one privately.
 
 ## Reporting
 
-Use [Report a vulnerability](https://github.com/PTK030/ckb-lifeline/security/advisories/new)
+Use [Report a vulnerability](https://github.com/ptakkakh/ckb-lifeline/security/advisories/new)
 on GitHub. Say what you found, how to reproduce it and which version you
 used. Never include a private key.
 

@@ -82,7 +82,7 @@ Lista trafia do aplikacji przy jej budowaniu. Węzeł z listy nie może nikogo p
 ### Uruchom węzeł
 
 ```bash
-git clone https://github.com/PTK030/ckb-lifeline
+git clone https://github.com/ptakkakh/ckb-lifeline
 cd ckb-lifeline
 sudo sh node/scripts/setup-vps.sh
 cp node/.env.example node/.env     # Twoja domena, mainnet albo testnet
@@ -113,7 +113,7 @@ npx lifeline verify --network mainnet        # po jednej próbie B i C, ok. 5 mi
 npx lifeline test --network mainnet --conditions A,B --trials 10 --location <gdzie jesteś>
 ```
 
-Albo bez Node.js: `docker run --rm ghcr.io/ptk030/lifeline-test verify --network mainnet`.
+Albo bez Node.js: `docker run --rm ghcr.io/ptakkakh/lifeline-test verify --network mainnet`.
 
 ## Niezależne węzły
 

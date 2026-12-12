@@ -82,7 +82,7 @@ The list is copied into an app when it is built. A node in it cannot redirect an
 ### Run a node
 
 ```bash
-git clone https://github.com/PTK030/ckb-lifeline
+git clone https://github.com/ptakkakh/ckb-lifeline
 cd ckb-lifeline
 sudo sh node/scripts/setup-vps.sh
 cp node/.env.example node/.env     # your domain, mainnet or testnet
@@ -113,7 +113,7 @@ npx lifeline verify --network mainnet        # one trial of B and of C, ~5 minut
 npx lifeline test --network mainnet --conditions A,B --trials 10 --location <where you are>
 ```
 
-Or without Node.js: `docker run --rm ghcr.io/ptk030/lifeline-test verify --network mainnet`.
+Or without Node.js: `docker run --rm ghcr.io/ptakkakh/lifeline-test verify --network mainnet`.
 
 ## Independent nodes
 

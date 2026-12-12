@@ -1,7 +1,7 @@
 # The lifeline tools with a browser, so a test runs with one command:
 #
-#   docker run --rm ghcr.io/ptk030/lifeline-test verify --network mainnet
-#   docker run --rm -v "$PWD/data:/app/data" ghcr.io/ptk030/lifeline-test test --network mainnet --conditions A,B
+#   docker run --rm ghcr.io/ptakkakh/lifeline-test verify --network mainnet
+#   docker run --rm -v "$PWD/data:/app/data" ghcr.io/ptakkakh/lifeline-test test --network mainnet --conditions A,B
 #
 # Built from the repository root: docker build -f docker/lifeline-test.Dockerfile .
 
